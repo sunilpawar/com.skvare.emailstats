@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<menu>
+  <item>
+    <path>civicrm/emailstats/dashboard</path>
+    <page_callback>CRM_Emailstats_Page_Dashboard</page_callback>
+    <title>Email Statistics Dashboard</title>
+    <access_arguments>access CiviMail</access_arguments>
+    <icon>crm-i fa-chart-bar</icon>
+  </item>
+  <item>
+    <path>civicrm/admin/emailstats</path>
+    <page_callback>CRM_Emailstats_Form_Settings</page_callback>
+    <title>Settings</title>
+    <access_arguments>access CiviCRM</access_arguments>
+  </item>
+</menu>
